@@ -143,7 +143,7 @@ do
         do
             if [[ -x "${p}/debugserver" ]]
             then
-                export LLDB_DEBUGSERVER_PATH="${p}/debugserver"
+                _run --direct export LLDB_DEBUGSERVER_PATH="${p}/debugserver"
             fi
         done
     fi
